@@ -56,7 +56,7 @@ Automatic weld seam detection is a cornerstone of intelligent manufacturing, yet
 
 ### 3.1. Training/Testing
 
-The training and testing experiments are conducted using [PyTorch](https://github.com/pytorch/pytorch) with one NVIDIA 3090 GPU with 24 GB memory.
+The training and testing experiments are conducted using [PyTorch](https://github.com/pytorch/pytorch) with one NVIDIA 4090 GPU with 24 GB memory.
 
 1. Configuring your environment (Prerequisites):
     
